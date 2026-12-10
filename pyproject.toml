@@ -1,0 +1,21 @@
+[project]
+name = "django-gdrive"
+version = "0.1.0"
+description = "Google Drive storage backends for Django 6+, featuring direct-to-Drive streaming (GoogleDriveStorage) and local-first asynchronous mirroring via Django's Tasks framework (CachedGoogleDriveStorage)."
+readme = "README.md"
+authors = [
+    { name = "edu292", email = "eduskoroboatei@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "django>=6",
+    "google-api-python-client>=2.204.0",
+    "google-auth>=2.63.4",
+]
+
+[project.scripts]
+django-gdrive = "django_gdrive:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
